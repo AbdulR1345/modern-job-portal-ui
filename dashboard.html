@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your job search dashboard - track applications and saved jobs">
+  <title>Dashboard | JobPortal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- Navigation -->
+    <header class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">JP</span>
+          JobPortal
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Jobs</a>
+          <a href="company.html">Companies</a>
+          <a href="dashboard.html" class="active">Dashboard</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="btn btn-ghost btn-sm">Sign In</button>
+          <button class="btn btn-primary btn-sm">Post a Job</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Dashboard -->
+    <main class="main-content">
+      <div class="container">
+        <div class="dashboard-layout">
+
+          <!-- Sidebar -->
+          <aside class="dashboard-sidebar">
+            <div class="user-profile">
+              <div class="avatar">AR</div>
+              <h3>Abdul Rahaman</h3>
+              <p>Frontend Developer</p>
+            </div>
+            <nav class="dashboard-nav">
+              <a href="#" class="active">
+                <span class="nav-icon">&#128202;</span>
+                Overview
+              </a>
+              <a href="#">
+                <span class="nav-icon">&#128188;</span>
+                My Applications
+              </a>
+              <a href="#">
+                <span class="nav-icon">&#9733;</span>
+                Saved Jobs
+              </a>
+              <a href="#">
+                <span class="nav-icon">&#128100;</span>
+                Profile
+              </a>
+              <a href="#">
+                <span class="nav-icon">&#9881;</span>
+                Settings
+              </a>
+            </nav>
+          </aside>
+
+          <!-- Dashboard Content -->
+          <div class="dashboard-main">
+            <h1 style="font-size: 1.5rem; margin-bottom: 8px;">Welcome back, Abdul!</h1>
+            <p style="color: var(--text-muted); margin-bottom: 28px;">Here's an overview of your job search progress.</p>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div class="stat-icon blue">&#128188;</div>
+                <div class="stat-value">12</div>
+                <div class="stat-label">Applications Sent</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon green">&#128197;</div>
+                <div class="stat-value">3</div>
+                <div class="stat-label">Interviews Scheduled</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon purple">&#9733;</div>
+                <div class="stat-value">8</div>
+                <div class="stat-label">Saved Jobs</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon orange">&#128065;</div>
+                <div class="stat-value">156</div>
+                <div class="stat-label">Profile Views</div>
+              </div>
+            </div>
+
+            <!-- Profile Completion -->
+            <div class="dashboard-section">
+              <h2>Profile Completion</h2>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;">Your profile is 75% complete. Add more details to stand out!</p>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 75%;"></div>
+              </div>
+              <button class="btn btn-outline btn-sm mt-4">Complete Profile</button>
+            </div>
+
+            <!-- Recent Applications -->
+            <div class="dashboard-section">
+              <h2>
+                Recent Applications
+                <a href="#" style="font-size: 0.85rem; color: var(--primary); font-weight: 500;">View all</a>
+              </h2>
+
+              <div class="application-item">
+                <div class="company-logo">G</div>
+                <div class="application-info">
+                  <h4>Senior Frontend Developer</h4>
+                  <p>Google · Applied 2 days ago</p>
+                </div>
+                <span class="status-badge review">Under Review</span>
+              </div>
+
+              <div class="application-item">
+                <div class="company-logo">S</div>
+                <div class="application-info">
+                  <h4>Full Stack Engineer</h4>
+                  <p>Stripe · Applied 5 days ago</p>
+                </div>
+                <span class="status-badge interview">Interview</span>
+              </div>
+
+              <div class="application-item">
+                <div class="company-logo">M</div>
+                <div class="application-info">
+                  <h4>UI/UX Designer</h4>
+                  <p>Microsoft · Applied 1 week ago</p>
+                </div>
+                <span class="status-badge applied">Applied</span>
+              </div>
+
+              <div class="application-item">
+                <div class="company-logo">N</div>
+                <div class="application-info">
+                  <h4>Data Analyst</h4>
+                  <p>Netflix · Applied 2 weeks ago</p>
+                </div>
+                <span class="status-badge rejected">Not Selected</span>
+              </div>
+            </div>
+
+            <!-- Saved Jobs -->
+            <div class="dashboard-section">
+              <h2>
+                Saved Jobs
+                <a href="index.html" style="font-size: 0.85rem; color: var(--primary); font-weight: 500;">Browse more</a>
+              </h2>
+
+              <div class="jobs-grid">
+                <article class="job-card">
+                  <div class="company-logo">F</div>
+                  <div class="job-info">
+                    <h3>DevOps Engineer</h3>
+                    <p class="company-name">Figma · Remote</p>
+                    <div class="job-meta">
+                      <span class="tag success">$130k - $170k</span>
+                    </div>
+                  </div>
+                  <div class="job-actions">
+                    <button class="btn btn-primary btn-sm">Apply</button>
+                  </div>
+                </article>
+
+                <article class="job-card">
+                  <div class="company-logo">A</div>
+                  <div class="job-info">
+                    <h3>Product Marketing Manager</h3>
+                    <p class="company-name">Amazon · New York, NY</p>
+                    <div class="job-meta">
+                      <span class="tag success">$110k - $150k</span>
+                    </div>
+                  </div>
+                  <div class="job-actions">
+                    <button class="btn btn-primary btn-sm">Apply</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 JobPortal UI. Built with HTML &amp; CSS.</p>
+        <div class="footer-links">
+          <a href="#">About</a>
+          <a href="#">Privacy</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

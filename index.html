@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modern Job Portal UI - Find your dream job with smart search and filters">
+  <title>JobPortal - Find Your Dream Job</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- Navigation -->
+    <header class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">JP</span>
+          JobPortal
+        </a>
+        <nav class="nav-links">
+          <a href="index.html" class="active">Jobs</a>
+          <a href="company.html">Companies</a>
+          <a href="dashboard.html">Dashboard</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="btn btn-ghost btn-sm">Sign In</button>
+          <button class="btn btn-primary btn-sm">Post a Job</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero with Search -->
+    <section class="hero">
+      <div class="container">
+        <h1>Find Your Dream Job Today</h1>
+        <p>Discover thousands of opportunities from top companies worldwide</p>
+        <form class="search-bar" action="#" method="get">
+          <div class="search-field">
+            <span class="search-icon">&#128269;</span>
+            <input type="text" name="keyword" placeholder="Job title, keywords, or company">
+          </div>
+          <div class="search-field">
+            <span class="search-icon">&#128205;</span>
+            <input type="text" name="location" placeholder="City, state, or remote">
+          </div>
+          <div class="search-field">
+            <span class="search-icon">&#128188;</span>
+            <select name="category">
+              <option value="">All Categories</option>
+              <option value="tech">Technology</option>
+              <option value="design">Design</option>
+              <option value="marketing">Marketing</option>
+              <option value="finance">Finance</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Search Jobs</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="container">
+        <div class="jobs-layout">
+
+          <!-- Search Filters Sidebar -->
+          <aside class="filters-sidebar">
+            <h3>
+              Filters
+              <a href="#" style="font-size: 0.85rem; color: var(--primary); font-weight: 500;">Clear all</a>
+            </h3>
+
+            <div class="filter-group">
+              <h4>Job Type</h4>
+              <label class="filter-option">
+                <input type="checkbox" name="type" value="full-time" checked>
+                Full-time
+                <span class="filter-count">124</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" name="type" value="part-time">
+                Part-time
+                <span class="filter-count">38</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" name="type" value="contract">
+                Contract
+                <span class="filter-count">52</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" name="type" value="remote">
+                Remote
+                <span class="filter-count">89</span>
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Experience Level</h4>
+              <label class="filter-option">
+                <input type="radio" name="experience" value="entry">
+                Entry Level
+              </label>
+              <label class="filter-option">
+                <input type="radio" name="experience" value="mid" checked>
+                Mid Level
+              </label>
+              <label class="filter-option">
+                <input type="radio" name="experience" value="senior">
+                Senior
+              </label>
+              <label class="filter-option">
+                <input type="radio" name="experience" value="lead">
+                Lead / Manager
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Salary Range</h4>
+              <div class="salary-range">
+                <input type="number" placeholder="Min $" min="0">
+                <span>—</span>
+                <input type="number" placeholder="Max $" min="0">
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h4>Date Posted</h4>
+              <label class="filter-option">
+                <input type="radio" name="date" value="24h" checked>
+                Last 24 hours
+              </label>
+              <label class="filter-option">
+                <input type="radio" name="date" value="week">
+                Last week
+              </label>
+              <label class="filter-option">
+                <input type="radio" name="date" value="month">
+                Last month
+              </label>
+            </div>
+
+            <button class="btn btn-primary" style="width: 100%;">Apply Filters</button>
+          </aside>
+
+          <!-- Job Listings -->
+          <section class="jobs-list">
+            <div class="jobs-header">
+              <div>
+                <h2>Available Jobs</h2>
+                <p class="jobs-count">Showing <strong>6</strong> of 303 jobs</p>
+              </div>
+              <select class="sort-select" aria-label="Sort jobs">
+                <option>Most Relevant</option>
+                <option>Newest First</option>
+                <option>Salary: High to Low</option>
+                <option>Salary: Low to High</option>
+              </select>
+            </div>
+
+            <div class="jobs-grid">
+
+              <!-- Job Card 1 - Featured -->
+              <article class="job-card featured">
+                <div class="company-logo">G</div>
+                <div class="job-info">
+                  <h3>Senior Frontend Developer <span class="badge-featured">Featured</span></h3>
+                  <p class="company-name"><a href="company.html">Google</a> · San Francisco, CA</p>
+                  <div class="job-meta">
+                    <span class="tag primary">Full-time</span>
+                    <span class="tag">Remote OK</span>
+                    <span class="tag success">$140k - $180k</span>
+                  </div>
+                  <p class="job-description">Join our team to build next-generation web applications using React, TypeScript, and modern CSS. You'll work on products used by billions of users.</p>
+                </div>
+                <div class="job-actions">
+                  <span class="job-salary">$140k - $180k</span>
+                  <span class="job-posted">2 days ago</span>
+                  <button class="save-btn" title="Save job">&#9734;</button>
+                  <button class="btn btn-primary btn-sm">Apply Now</button>
+                </div>
+              </article>
+
+              <!-- Job Card 2 -->
+              <article class="job-card">
+                <div class="company-logo">M</div>
+                <div class="job-info">
+                  <h3>UI/UX Designer</h3>
+                  <p class="company-name"><a href="company.html">Microsoft</a> · Seattle, WA</p>
+                  <div class="job-meta">
+                    <span class="tag primary">Full-time</span>
+                    <span class="tag">Hybrid</span>
+                    <span class="tag">Design</span>
+                  </div>
+                  <p class="job-description">Create beautiful, intuitive interfaces for our cloud products. Collaborate with engineers and product managers to deliver exceptional user experiences.</p>
+                </div>
+                <div class="job-actions">
+                  <span class="job-salary">$95k - $130k</span>
+                  <span class="job-posted">3 days ago</span>
+                  <button class="save-btn" title="Save job">&#9734;</button>
+                  <button class="btn btn-outline btn-sm">Apply Now</button>
+                </div>
+              </article>
+
+              <!-- Job Card 3 -->
+              <article class="job-card">
+                <div class="company-logo">A</div>
+                <div class="job-info">
+                  <h3>Product Marketing Manager</h3>
+                  <p class="company-name"><a href="company.html">Amazon</a> · New York, NY</p>
+                  <div class="job-meta">
+                    <span class="tag primary">Full-time</span>
+                    <span class="tag">On-site</span>
+                    <span class="tag">Marketing</span>
+                  </div>
+                  <p class="job-description">Drive go-to-market strategy for new AWS services. Lead cross-functional teams and develop compelling product narratives.</p>
+                </div>
+                <div class="job-actions">
+                  <span class="job-salary">$110k - $150k</span>
+                  <span class="job-posted">1 week ago</span>
+                  <button class="save-btn" title="Save job">&#9734;</button>
+                  <button class="btn btn-outline btn-sm">Apply Now</button>
+                </div>
+              </article>
+
+              <!-- Job Card 4 -->
+              <article class="job-card">
+                <div class="company-logo">S</div>
+                <div class="job-info">
+                  <h3>Full Stack Engineer</h3>
+                  <p class="company-name"><a href="company.html">Stripe</a> · Remote</p>
+                  <div class="job-meta">
+                    <span class="tag primary">Full-time</span>
+                    <span class="tag success">Remote</span>
+                    <span class="tag">Technology</span>
+                  </div>
+                  <p class="job-description">Build payment infrastructure that powers the internet economy. Work with Ruby, JavaScript, and distributed systems at scale.</p>
+                </div>
+                <div class="job-actions">
+                  <span class="job-salary">$150k - $200k</span>
+                  <span class="job-posted">4 days ago</span>
+                  <button class="save-btn" title="Save job">&#9734;</button>
+                  <button class="btn btn-outline btn-sm">Apply Now</button>
+                </div>
+              </article>
+
+              <!-- Job Card 5 -->
+              <article class="job-card">
+                <div class="company-logo">N</div>
+                <div class="job-info">
+                  <h3>Data Analyst</h3>
+                  <p class="company-name"><a href="company.html">Netflix</a> · Los Gatos, CA</p>
+                  <div class="job-meta">
+                    <span class="tag primary">Full-time</span>
+                    <span class="tag">Hybrid</span>
+                    <span class="tag">Analytics</span>
+                  </div>
+                  <p class="job-description">Analyze viewer behavior and content performance to inform strategic decisions. SQL, Python, and Tableau experience required.</p>
+                </div>
+                <div class="job-actions">
+                  <span class="job-salary">$85k - $115k</span>
+                  <span class="job-posted">5 days ago</span>
+                  <button class="save-btn" title="Save job">&#9734;</button>
+                  <button class="btn btn-outline btn-sm">Apply Now</button>
+                </div>
+              </article>
+
+              <!-- Job Card 6 -->
+              <article class="job-card">
+                <div class="company-logo">F</div>
+                <div class="job-info">
+                  <h3>DevOps Engineer</h3>
+                  <p class="company-name"><a href="company.html">Figma</a> · San Francisco, CA</p>
+                  <div class="job-meta">
+                    <span class="tag primary">Contract</span>
+                    <span class="tag">Remote OK</span>
+                    <span class="tag">Infrastructure</span>
+                  </div>
+                  <p class="job-description">Maintain and scale our cloud infrastructure on AWS and Kubernetes. Automate deployments and improve system reliability.</p>
+                </div>
+                <div class="job-actions">
+                  <span class="job-salary">$130k - $170k</span>
+                  <span class="job-posted">1 day ago</span>
+                  <button class="save-btn" title="Save job">&#9734;</button>
+                  <button class="btn btn-outline btn-sm">Apply Now</button>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 JobPortal UI. Built with HTML &amp; CSS.</p>
+        <div class="footer-links">
+          <a href="#">About</a>
+          <a href="#">Privacy</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
